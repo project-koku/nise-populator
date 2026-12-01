@@ -14,6 +14,7 @@ virtualenv = ">=21.14.13"  # floor: COST-8472/8475/8477/8480/8505 (fixed in 21.1
 pyasn1 = ">=0.6.5"  # floor: COST-8533/8535/8538/8542 (fixed in 0.6.5)
 requests = "*"
 cryptography = "*"
+urllib3 = ">=2.6.3"  # floor: CVE-2026-21441 redirect decompression bomb (fixed in 2.6.3+)
 
 [dev-packages]
 cython = "<3.4"
